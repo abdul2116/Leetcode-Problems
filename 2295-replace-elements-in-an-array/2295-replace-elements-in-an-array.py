@@ -7,7 +7,6 @@ class Solution:
             i = pos[old]
             nums[i] = new
             pos[new] = i
-            del pos[old]
         return nums
 
 
