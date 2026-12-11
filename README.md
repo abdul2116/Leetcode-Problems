@@ -75,6 +75,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [0031-next-permutation](https://github.com/abdul2116/Leetcode-Problems/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/abdul2116/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/abdul2116/Leetcode-Problems/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/abdul2116/Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/abdul2116/Leetcode-Problems/tree/master/0344-reverse-string) |
@@ -104,6 +105,7 @@ My solved LeetCode problems organized by topic and difficulty
 | ------- |
 | [0001-two-sum](https://github.com/abdul2116/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abdul2116/Leetcode-Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0141-linked-list-cycle](https://github.com/abdul2116/Leetcode-Problems/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/abdul2116/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/abdul2116/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/0349-intersection-of-two-arrays) |
@@ -215,6 +217,7 @@ My solved LeetCode problems organized by topic and difficulty
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/abdul2116/Leetcode-Problems/tree/master/0141-linked-list-cycle) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/abdul2116/Leetcode-Problems/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Prefix Sum
 |  |
@@ -237,4 +240,8 @@ My solved LeetCode problems organized by topic and difficulty
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/abdul2116/Leetcode-Problems/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
