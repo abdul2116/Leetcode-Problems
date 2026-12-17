@@ -171,6 +171,7 @@ My solved LeetCode problems organized by topic and difficulty
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/abdul2116/Leetcode-Problems/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/abdul2116/Leetcode-Problems/tree/master/0206-reverse-linked-list) |
 | [0486-predict-the-winner](https://github.com/abdul2116/Leetcode-Problems/tree/master/0486-predict-the-winner) |
 ## Divide and Conquer
 |  |
@@ -230,6 +231,7 @@ My solved LeetCode problems organized by topic and difficulty
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/abdul2116/Leetcode-Problems/tree/master/0141-linked-list-cycle) |
+| [0206-reverse-linked-list](https://github.com/abdul2116/Leetcode-Problems/tree/master/0206-reverse-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/abdul2116/Leetcode-Problems/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Prefix Sum
 |  |
