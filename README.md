@@ -50,6 +50,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/abdul2116/Leetcode-Problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/abdul2116/Leetcode-Problems/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/abdul2116/Leetcode-Problems/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/abdul2116/Leetcode-Problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abdul2116/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -192,6 +193,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [0486-predict-the-winner](https://github.com/abdul2116/Leetcode-Problems/tree/master/0486-predict-the-winner) |
 | [1563-stone-game-v](https://github.com/abdul2116/Leetcode-Problems/tree/master/1563-stone-game-v) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abdul2116/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abdul2116/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Heap (Priority Queue)
 |  |
@@ -236,6 +238,7 @@ My solved LeetCode problems organized by topic and difficulty
 ## Prefix Sum
 |  |
 | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/abdul2116/Leetcode-Problems/tree/master/3904-smallest-stable-index-ii) |
 ## Stack
@@ -266,4 +269,8 @@ My solved LeetCode problems organized by topic and difficulty
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/abdul2116/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
