@@ -40,6 +40,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1563-stone-game-v](https://github.com/abdul2116/Leetcode-Problems/tree/master/1563-stone-game-v) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/abdul2116/Leetcode-Problems/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/abdul2116/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abdul2116/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -86,6 +87,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [0344-reverse-string](https://github.com/abdul2116/Leetcode-Problems/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abdul2116/Leetcode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
@@ -96,6 +98,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [0344-reverse-string](https://github.com/abdul2116/Leetcode-Problems/tree/master/0344-reverse-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/abdul2116/Leetcode-Problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/abdul2116/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/abdul2116/Leetcode-Problems/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
