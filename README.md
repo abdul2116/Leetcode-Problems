@@ -44,6 +44,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [1992-find-all-groups-of-farmland](https://github.com/abdul2116/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abdul2116/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/abdul2116/Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abdul2116/Leetcode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -248,6 +249,7 @@ My solved LeetCode problems organized by topic and difficulty
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/abdul2116/Leetcode-Problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2104-sum-of-subarray-ranges](https://github.com/abdul2116/Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -276,4 +278,8 @@ My solved LeetCode problems organized by topic and difficulty
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/abdul2116/Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
