@@ -101,6 +101,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/abdul2116/Leetcode-Problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/abdul2116/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/abdul2116/Leetcode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/abdul2116/Leetcode-Problems/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -198,6 +199,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abdul2116/Leetcode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0486-predict-the-winner](https://github.com/abdul2116/Leetcode-Problems/tree/master/0486-predict-the-winner) |
 | [1563-stone-game-v](https://github.com/abdul2116/Leetcode-Problems/tree/master/1563-stone-game-v) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/abdul2116/Leetcode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abdul2116/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abdul2116/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abdul2116/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
