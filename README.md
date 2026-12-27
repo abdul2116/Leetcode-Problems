@@ -107,6 +107,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/abdul2116/Leetcode-Problems/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abdul2116/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/abdul2116/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -167,6 +168,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/abdul2116/Leetcode-Problems/tree/master/3536-maximum-product-of-two-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abdul2116/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/abdul2116/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -174,6 +176,7 @@ My solved LeetCode problems organized by topic and difficulty
 | [2149-rearrange-array-elements-by-sign](https://github.com/abdul2116/Leetcode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/abdul2116/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abdul2116/Leetcode-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3894-traffic-signal-color](https://github.com/abdul2116/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
